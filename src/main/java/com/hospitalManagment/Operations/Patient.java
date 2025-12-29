@@ -10,6 +10,13 @@ import java.sql.PreparedStatement;
 public class Patient {
 
 
+    public Patient(int i, String name, int age) {
+    }
+
+    public Patient() {
+
+    }
+
     public void AddPatient(User p) throws Exception {
         String query = "INSERT INTO patients (Name,Age,Gender)VALUES (?,?,?)";
 
@@ -40,4 +47,12 @@ public class Patient {
 
     }
 
+    public String getName() {
+        return getName();
+    }
+
+    public int getAge() {
+
+        return getAge();
+    }
 }
